@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 数据文件
+data/*.json
+todo_list_data.json
+
+# 虚拟环境
+venv/
+env/
+
+# 系统文件
+.DS_Store
+Thumbs.db
